@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Premium lash, brow and waxing services at 7 Fola Osibo Street, Lekki, Lagos. Book your appointment today.">
+
+<title>Luxe Beauty Studio | Lash & Brow</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+  --dark: #251a1c;
+  --pink: #d5a1a1;
+  --light-pink: #f5e8e5;
+  --cream: #fffaf7;
+  --white: #fff;
+  --gray: #827779;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--dark);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* NAVIGATION */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255,250,247,.97);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #eee1dd;
+}
+
+.navbar {
+  min-height: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: var(--pink);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 12px;
+  font-weight: 700;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: #bd8589;
+}
+
+.nav-book {
+  background: var(--dark);
+  color: white !important;
+  padding: 14px 22px;
+}
+
+.menu-btn {
+  display: none;
+  border: none;
+  background: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(25,17,19,.83),
+      rgba(25,17,19,.25)
+    ),
+    url("https://i.ibb.co/XfNccw0P/IMG-3198.jpg")
+    center 40% / cover no-repeat;
+
+  color: white;
+}
+
+.hero-content {
+  max-width: 650px;
+  padding: 100px 0;
+  animation: fadeUp 1s ease;
+}
+
+.eyebrow {
+  color: #efc5c5;
+  font-size: 11px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 7vw, 85px);
+  line-height: 1.1;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+.hero h1 span {
+  color: #e8baba;
+  font-style: italic;
+}
+
+.hero p {
+  max-width: 480px;
+  color: #f3e8e8;
+  line-height: 1.9;
+  font-size: 14px;
+  margin-bottom: 35px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 17px 30px;
+  background: var(--pink);
+  color: var(--dark);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border: 1px solid var(--pink);
+  transition: .3s;
+}
+
+.btn:hover {
+  background: white;
+  border-color: white;
+}
+
+/* INTRO */
+
+.intro {
+  padding: 110px 0;
+  text-align: center;
+}
+
+.label {
+  color: #b67d80;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-bottom: 18px;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px, 5vw, 50px);
+  font-weight: 500;
+  margin-bottom: 22px;
+}
+
+.intro p {
+  max-width: 700px;
+  margin: auto;
+  color: var(--gray);
+  font-size: 14px;
+  line-height: 2;
+}
+
+/* SERVICES */
+
+.services {
+  padding: 100px 0;
+  background: var(--light-pink);
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.service-card {
+  background: white;
+  padding: 45px 30px;
+  text-align: center;
+  transition: .4s;
+  border-bottom: 3px solid transparent;
+}
+
+.service-card:hover {
+  transform: translateY(-9px);
+  border-color: var(--pink);
+}
+
+.service-icon {
+  font-size: 35px;
+  color: var(--pink);
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.service-card p {
+  color: var(--gray);
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+.service-card a {
+  color: #ae7478;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* LASH GALLERY */
+
+.gallery {
+  padding: 110px 0;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.gallery-item {
+  height: 380px;
+  overflow: hidden;
+  background: var(--light-pink);
+  position: relative;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .7s;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.08);
+}
+
+/* BOOKING */
+
+.booking {
+  background: var(--dark);
+  color: white;
+  padding: 110px 20px;
+  text-align: center;
+}
+
+.booking h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(36px, 5vw, 58px);
+  font-weight: 500;
+  max-width: 750px;
+  margin: auto auto 20px;
+}
+
+.booking p {
+  color: #d8c9c9;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 35px;
+}
+
+/* LOCATION */
+
+.location {
+  padding: 110px 0;
+}
+
+.location-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.location-info h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 44px;
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+
+.location-info p {
+  color: var(--gray);
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 18px;
+}
+
+.location-info strong {
+  color: var(--dark);
+}
+
+.map {
+  width: 100%;
+  height: 390px;
+  border: none;
+}
+
+/* FOOTER */
+
+footer {
+  background: #191315;
+  color: white;
+  padding: 55px 0 25px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.footer-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+}
+
+.footer-brand span {
+  color: var(--pink);
+}
+
+.footer-content p {
+  color: #c6b6b6;
+  font-size: 12px;
+  line-height: 2;
+}
+
+.footer-bottom {
+  border-top: 1px solid #403638;
+  margin-top: 35px;
+  padding-top: 22px;
+  text-align: center;
+  color: #a99a9a;
+  font-size: 11px;
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 1000;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #25D366;
+  color: white;
+  font-size: 29px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.2);
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media(max-width: 800px) {
+
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    background: var(--cream);
+    flex-direction: column;
+    gap: 0;
+    padding: 20px 5%;
+    align-items: stretch;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li a {
+    display: block;
+    padding: 15px 0;
+  }
+
+  .nav-links .nav-book {
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .hero {
+    min-height: 570px;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .gallery-item {
+    height: 260px;
+  }
+
+  .location-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .location-info h2 {
+    font-size: 36px;
+  }
+
+  .intro,
+  .services,
+  .gallery,
+  .location {
+    padding: 75px 0;
+  }
+
+}
+
+@media(max-width: 420px) {
+
+  .logo {
+    font-size: 22px;
+  }
+
+  .gallery-item {
+    height: 190px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+  <div class="container navbar">
+
+    <a href="#home" class="logo">
+      LUXE<span>.</span> BEAUTY
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+      ☰
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#location">Contact</a></li>
+
+      <li>
+        <a class="nav-book"
+           href="https://wa.me/2349048410215"
+           target="_blank">
+          BOOK NOW ↗
+        </a>
+      </li>
+
+    </ul>
+
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+  <div class="container">
+
+    <div class="hero-content">
+
+      <div class="eyebrow">
+        BEAUTY • CONFIDENCE • ELEGANCE
+      </div>
+
+      <h1>
+        Beautiful Lashes.<br>
+        <span>Beautiful You.</span>
+      </h1>
+
+      <p>
+        Enhance your natural beauty with beautiful
+        lash transformations, professional brow services
+        and waxing treatments.
+      </p>
+
+      <a href="https://wa.me/2349048410215?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment."
+         class="btn"
+         target="_blank">
+        BOOK YOUR APPOINTMENT ↗
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="intro" id="about">
+
+  <div class="container">
+
+    <div class="label">
+      WELCOME TO OUR BEAUTY SPACE
+    </div>
+
+    <h2 class="section-title">
+      A Little Detail. A Lovely Difference.
+    </h2>
+
+    <p>
+      Welcome to your beauty destination in Lekki, Lagos.
+      We specialise in lash enhancements, brow services
+      and waxing. Discover beautiful styles and enjoy
+      a beauty experience designed around you.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+  <div class="container">
+
+    <div class="heading">
+
+      <div class="label">WHAT WE OFFER</div>
+
+      <h2 class="section-title">
+        Our Beauty Services
+      </h2>
+
+    </div>
+
+    <div class="service-grid">
+
+      <div class="service-card">
+
+        <div class="service-icon">✦</div>
+
+        <h3>Lash Services</h3>
+
+        <p>
+          Explore beautiful lash styles and enhancements
+          designed to complement your eyes.
+        </p>
+
+        <a href="https://wa.me/2349048410215?text=Hello%2C%20I%20want%20to%20enquire%20about%20lash%20services."
+           target="_blank">
+          BOOK LASH SERVICES ↗
+        </a>
+
+      </div>
+
+      <div class="service-card">
+
+        <div class="service-icon">✧</div>
+
+        <h3>Brow Services</h3>
+
+        <p>
+          Enhance your natural brows with our available
+          brow beauty services.
+        </p>
+
+        <a href="https://wa.me/2349048410215?text=Hello%2C%20I%20want%20to%20enquire%20about%20brow%20services."
+           target="_blank">
+          BOOK BROW SERVICES ↗
+        </a>
+
+      </div>
+
+      <div class="service-card">
+
+        <div class="service-icon">♡</div>
+
+        <h3>Waxing Services</h3>
+
+        <p>
+          Contact us to discover our waxing services
+          and available appointment times.
+        </p>
+
+        <a href="https://wa.me/2349048410215?text=Hello%2C%20I%20want%20to%20enquire%20about%20waxing."
+           target="_blank">
+          BOOK WAXING ↗
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- LASH GALLERY -->
+
+<section class="gallery" id="gallery">
+
+  <div class="container">
+
+    <div class="heading">
+
+      <div class="label">OUR WORK</div>
+
+      <h2 class="section-title">
+        The Lash Gallery
+      </h2>
+
+    </div>
+
+    <div class="gallery-grid">
+
+      <div class="gallery-item">
+        <img
+          src="https://i.ibb.co/XfNccw0P/IMG-3198.jpg"
+          alt="Lash extension work"
+          loading="lazy">
+      </div>
+
+      <div class="gallery-item">
+        <img
+          src="https://i.ibb.co/1GbVB3Wr/IMG-3197.jpg"
+          alt="Beautiful eyelash extensions"
+          loading="lazy">
+      </div>
+
+      <div class="gallery-item">
+        <img
+          src="https://i.ibb.co/N2WGBnL7/IMG-3196.jpg"
+          alt="Professional lash work"
+          loading="lazy">
+      </div>
+
+      <div class="gallery-item">
+        <img
+          src="https://i.ibb.co/B0f0MVx/IMG-3195.jpg"
+          alt="Eyelash extension transformation"
+          loading="lazy">
+      </div>
+
+      <div class="gallery-item">
+        <img
+          src="https://i.ibb.co/vC11Gz8d/IMG-3194.jpg"
+          alt="Lash beauty treatment"
+          loading="lazy">
+      </div>
+
+      <div class="gallery-item">
+        <img
+          src="https://i.ibb.co/V0dszm5H/IMG-3193.jpg"
+          alt="Lash extension result"
+          loading="lazy">
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- BOOKING -->
+
+<section class="booking">
+
+  <div class="container">
+
+    <div class="label">
+      YOUR BEAUTY JOURNEY STARTS HERE
+    </div>
+
+    <h2>
+      Ready For Your Beauty Transformation?
+    </h2>
+
+    <p>
+      Your next beauty appointment is just a message away.
+      Contact us on WhatsApp to ask about our services
+      and arrange your booking.
+    </p>
+
+    <a href="https://wa.me/2349048410215?text=Hello%2C%20I%20would%20like%20to%20make%20a%20booking."
+       class="btn"
+       target="_blank">
+      BOOK ON WHATSAPP ↗
+    </a>
+
+  </div>
+
+</section>
+
+<!-- LOCATION -->
+
+<section class="location" id="location">
+
+  <div class="container location-grid">
+
+    <div class="location-info">
+
+      <div class="label">
+        COME VISIT US
+      </div>
+
+      <h2>
+        Let's Make You Feel Beautiful.
+      </h2>
+
+      <p>
+        <strong>Location:</strong><br>
+        7, Fola Osibo Street, Lekki, Lagos, Nigeria.
+      </p>
+
+      <p>
+        <strong>Services:</strong><br>
+        Lash | Brow & Wax Services
+      </p>
+
+      <p>
+        <strong>Wednesday:</strong><br>
+        10:00 AM – 8:00 PM
+      </p>
+
+      <p>
+        <strong>Bookings:</strong><br>
+        Available any day. Contact us to confirm your appointment.
+      </p>
+
+      <a href="https://wa.me/2349048410215"
+         class="btn"
+         target="_blank">
+        CONTACT US ↗
+      </a>
+
+      <br><br>
+
+      <a href="https://www.google.com/maps/search/?api=1&query=7+Fola+Osibo+Street+Lekki+Lagos"
+         target="_blank"
+         style="color:#b67d80;font-size:13px;font-weight:700;">
+        GET DIRECTIONS ON GOOGLE MAPS →
+      </a>
+
+    </div>
+
+    <iframe
+      class="map"
+      src="https://maps.google.com/maps?q=7%20Fola%20Osibo%20Street%20Lekki%20Lagos&z=15&output=embed"
+      loading="lazy"
+      allowfullscreen
+      title="Luxe Beauty location">
+    </iframe>
+
+  </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <div class="container">
+
+    <div class="footer-content">
+
+      <div>
+
+        <div class="footer-brand">
+          LUXE<span>.</span> BEAUTY
+        </div>
+
+        <p>
+          Lash • Brow • Wax Services
+        </p>
+
+      </div>
+
+      <div>
+
+        <p>
+          7, Fola Osibo Street,<br>
+          Lekki, Lagos, Nigeria.
+        </p>
+
+        <p>
+          +234 904 841 0215
+        </p>
+
+      </div>
+
+      <div>
+
+        <a href="https://wa.me/2349048410215"
+           class="btn"
+           target="_blank">
+          WHATSAPP US ↗
+        </a>
+
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+      © 2026 Luxe Beauty Studio. All Rights Reserved.
+
+    </div>
+
+  </div>
+
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+
+<a href="https://wa.me/2349048410215?text=Hello%2C%20I%20would%20like%20to%20make%20an%20appointment."
+   class="whatsapp"
+   target="_blank"
+   aria-label="Chat with us on WhatsApp">
+
+  ☎
+
+</a>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+const menuBtn = document.getElementById("menuBtn");
+
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function() {
+
+  navLinks.classList.toggle("active");
+
+  menuBtn.textContent =
+    navLinks.classList.contains("active") ? "×" : "☰";
+
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+  link.addEventListener("click", function() {
+
+    navLinks.classList.remove("active");
+
+    menuBtn.textContent = "☰";
+
+  });
+
+});
+
+</script>
+
+</body>
+</html>
